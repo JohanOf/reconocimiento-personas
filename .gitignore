@@ -13,5 +13,6 @@ __pycache__/
 
 # Modelos entrenados (se comparten por Google Drive, no en GitHub)
 /modelo_reconocimiento.pt
+/modelo_reconocimientov2.pt
 models/*.pt
 *.pt

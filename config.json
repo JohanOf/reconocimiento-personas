@@ -1,5 +1,5 @@
 {
-  "ruta_modelo": "modelo_reconocimiento.pt",
+  "ruta_modelo": "modelo_reconocimientov2.pt",
   "ruta_detector": "scripts/extraccion_rostros/face_detection_yunet_2026may.onnx",
   "camara": 0,
   "umbral": null,
@@ -11,11 +11,11 @@
   "ventana_suavizado": 5,
   "espejo": true,
   "nombres_personas": {
-    "P01": "P01",
-    "P02": "P02",
-    "P03": "P03",
-    "P04": "P04",
-    "P05": "P05",
-    "P06": "P06"
+    "P01": "David Ramirez",
+    "P02": "Mateo Lopez",
+    "P03": "Damian Iza",
+    "P04": "Carlos Parreño",
+    "P05": "Richard Herk",
+    "P06": "Carlos Ortega"
   }
 }

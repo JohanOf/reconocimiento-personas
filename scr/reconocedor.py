@@ -52,6 +52,18 @@ def construir_modelo(
         )
         return model
 
+    if arch == "facenet_vggface2":
+        from facenet_pytorch import InceptionResnetV1
+
+        model = InceptionResnetV1(
+            pretrained=None,
+            classify=False,
+            dropout_prob=dropout if dropout > 0 else 0.4,
+        )
+        model.classify = True
+        model.logits = nn.Linear(512, num_clases)
+        return model
+
     raise ValueError(f"Arquitectura no soportada en inferencia: {arch}")
 
 

@@ -1,2 +1,11 @@
-/dataset 
-/datasets/
+# Datos y archivos personales (privacidad y peso)
+/dataset/
+/videos/
+/consentimientos/
+/FotosDocenteExtra/
+/Documentacion/
+
+# Entorno virtual y caché de Python
+/.venv/
+__pycache__/
+*.pyc

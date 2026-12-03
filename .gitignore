@@ -1,15 +1,17 @@
 # Datos y archivos personales (privacidad y peso)
 /dataset/
+/data/
 /videos/
 /consentimientos/
 /FotosDocenteExtra/
 /Documentacion/
-
 
 # Entorno virtual y caché de Python
 /.venv/
 __pycache__/
 *.pyc
 
-# Modelos entrenados
+# Modelos entrenados (se comparten por Google Drive, no en GitHub)
 /modelo_reconocimiento.pt
+models/*.pt
+*.pt

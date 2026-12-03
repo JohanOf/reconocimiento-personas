@@ -1,0 +1,21 @@
+{
+  "ruta_modelo": "modelo_reconocimiento.pt",
+  "ruta_detector": "scripts/extraccion_rostros/face_detection_yunet_2026may.onnx",
+  "camara": 0,
+  "umbral": null,
+  "confianza_detector": 0.85,
+  "margen_recorte": 0.15,
+  "min_rostro": 60,
+  "max_lado_detector": 640,
+  "cada_n_cuadros": 2,
+  "ventana_suavizado": 5,
+  "espejo": true,
+  "nombres_personas": {
+    "P01": "P01",
+    "P02": "P02",
+    "P03": "P03",
+    "P04": "P04",
+    "P05": "P05",
+    "P06": "P06"
+  }
+}

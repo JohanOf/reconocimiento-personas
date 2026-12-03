@@ -5,7 +5,11 @@
 /FotosDocenteExtra/
 /Documentacion/
 
+
 # Entorno virtual y caché de Python
 /.venv/
 __pycache__/
 *.pyc
+
+# Modelos entrenados
+/modelo_reconocimiento.pt
